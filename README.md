@@ -87,7 +87,8 @@ to Waveform.
 or .pdf format.
 
 ## Output:
-<img width="2720" height="1530" alt="serial adder" src="https://github.com/user-attachments/assets/3ad7c82b-512d-4609-a42a-9e3e12e61781" />
+<img width="1600" height="676" alt="image" src="https://github.com/user-attachments/assets/889a07f8-0c9a-4a59-9277-776908adc2da" />
+
 
 ## Conclusion:
 • The Serial Adder was successfully designed and simulated.
